@@ -1,0 +1,4 @@
+1. cd /Users/lydiaswango/Downloads/lab1_unix/data  |  cd Downloads/lab1_unix/data
+2. cd miRNA  |  cd ..
+3. touch sandbox/createEmpty.txt
+4. ls -la data/miRNA  |  ls -1 data/miRNA | wc -l
